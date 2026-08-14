@@ -1,0 +1,72 @@
+{
+  "dataset": "bbbc021",
+  "protocol": "fixed matched classes; paired class-level bootstrap; lower is better",
+  "note": "bootstrap_support_improvement is the fraction of bootstrap resamples with baseline minus ours greater than zero; it is not a formal p-value",
+  "num_classes": 17,
+  "seed": 0,
+  "num_bootstrap": 10000,
+  "classes": [
+    "AZ138",
+    "AZ258",
+    "PD-169316",
+    "PP-2",
+    "alsterpaullone",
+    "bryostatin",
+    "camptothecin",
+    "chlorambucil",
+    "cisplatin",
+    "colchicine",
+    "cytochalasin B",
+    "etoposide",
+    "floxuridine",
+    "methotrexate",
+    "mevinolin/lovastatin",
+    "mitomycin C",
+    "mitoxantrone"
+  ],
+  "FIDc": {
+    "baseline_mean": 93.36421876795151,
+    "ours_mean": 91.09045724307789,
+    "delta_mean": 2.2737615248736205,
+    "bootstrap_delta_ci95": [
+      -0.35834854350369943,
+      4.974885469324438
+    ],
+    "relative_improvement_percent": 2.435367161936901,
+    "bootstrap_relative_improvement_ci95": [
+      -0.4045902523761653,
+      5.219039198743084
+    ],
+    "bootstrap_support_improvement": 0.9504,
+    "classes_improved": 12,
+    "classes_tied": 0,
+    "classes_worse": 5
+  },
+  "KIDc": {
+    "baseline_mean": 0.06684456480776563,
+    "ours_mean": 0.06441436116309728,
+    "delta_mean": 0.0024302036446683523,
+    "bootstrap_delta_ci95": [
+      -0.0020104010096367677,
+      0.006798478467937781
+    ],
+    "relative_improvement_percent": 3.635603959210794,
+    "bootstrap_relative_improvement_ci95": [
+      -3.211348509914854,
+      9.889467995412046
+    ],
+    "bootstrap_support_improvement": 0.8609,
+    "classes_improved": 10,
+    "classes_tied": 0,
+    "classes_worse": 7
+  },
+  "provenance": {
+    "baseline_path": "results/paper_20260810/ablation/bbbc021_ablation_baseline_epoch4_fid5120_detail.json",
+    "baseline_sha256": "c847077663573b22d0639933bab0e4abfa912c8c61bcbafa2cbb9a8707d9b341",
+    "ours_path": "results/paper_20260810/ablation/bbbc021_ablation_full_epoch4_fid5120_detail.json",
+    "ours_sha256": "5908abd25b37f7bc63b307ca151d78641b048b3ff17023b3934ec4132af8f55e",
+    "class_list_path": null,
+    "class_list_sha256": null,
+    "numpy_version": "1.26.4"
+  }
+}

@@ -1,0 +1,72 @@
+{
+  "dataset": "bbbc021",
+  "protocol": "fixed matched classes; paired class-level bootstrap; lower is better",
+  "note": "bootstrap_support_improvement is the fraction of bootstrap resamples with baseline minus ours greater than zero; it is not a formal p-value",
+  "num_classes": 17,
+  "seed": 0,
+  "num_bootstrap": 10000,
+  "classes": [
+    "AZ138",
+    "AZ258",
+    "PD-169316",
+    "PP-2",
+    "alsterpaullone",
+    "bryostatin",
+    "camptothecin",
+    "chlorambucil",
+    "cisplatin",
+    "colchicine",
+    "cytochalasin B",
+    "etoposide",
+    "floxuridine",
+    "methotrexate",
+    "mevinolin/lovastatin",
+    "mitomycin C",
+    "mitoxantrone"
+  ],
+  "FIDc": {
+    "baseline_mean": 53.639828625847315,
+    "ours_mean": 52.865132948931524,
+    "delta_mean": 0.7746956769157904,
+    "bootstrap_delta_ci95": [
+      -0.32731993058148506,
+      1.7813690634334727
+    ],
+    "relative_improvement_percent": 1.444254571205862,
+    "bootstrap_relative_improvement_ci95": [
+      -0.6106821286767615,
+      3.2085210697155215
+    ],
+    "bootstrap_support_improvement": 0.9241,
+    "classes_improved": 12,
+    "classes_tied": 0,
+    "classes_worse": 5
+  },
+  "KIDc": {
+    "baseline_mean": 0.017080473275307345,
+    "ours_mean": 0.016236655578455505,
+    "delta_mean": 0.0008438176968518403,
+    "bootstrap_delta_ci95": [
+      -0.0007908752448308984,
+      0.0021732694318737146
+    ],
+    "relative_improvement_percent": 4.94024775104867,
+    "bootstrap_relative_improvement_ci95": [
+      -4.7135112429522295,
+      12.518927200145287
+    ],
+    "bootstrap_support_improvement": 0.8751,
+    "classes_improved": 13,
+    "classes_tied": 0,
+    "classes_worse": 4
+  },
+  "provenance": {
+    "baseline_path": "results/paper_20260810/ablation/bbbc021_sampling_ablate_no_freq_guidance_5120_detail.json",
+    "baseline_sha256": "ca315d96a1e7e3edb80ebdaae511ed11b16782f52e80a37d3b7d459fc5cf7c81",
+    "ours_path": "results/paper_20260810/ablation/bbbc021_sampling_ablate_with_freq_guidance_5120_detail.json",
+    "ours_sha256": "7193ec19b210e4eaa6614e8c8a55f2cee5f74829d6be151fdd46128cf041ae21",
+    "class_list_path": null,
+    "class_list_sha256": null,
+    "numpy_version": "1.26.4"
+  }
+}

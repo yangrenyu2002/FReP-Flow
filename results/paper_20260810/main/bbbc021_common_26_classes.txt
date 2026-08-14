@@ -1,0 +1,26 @@
+ALLN
+AZ138
+AZ258
+MG-132
+PD-169316
+PP-2
+alsterpaullone
+anisomycin
+bryostatin
+camptothecin
+chlorambucil
+cisplatin
+colchicine
+cytochalasin B
+demecolcine
+emetine
+etoposide
+floxuridine
+methotrexate
+mevinolin/lovastatin
+mitomycin C
+mitoxantrone
+nocodazole
+proteasome inhibitor I
+taxol
+vincristine

@@ -1,0 +1,14 @@
+FReP-Flow is a research extension of CellFlux.
+
+The conditional flow-matching backbone and supporting training infrastructure
+in this repository are derived from the official CellFlux implementation:
+https://github.com/yuhui-zh15/CellFlux
+
+Please cite the CellFlux paper when using this code:
+Y. Zhang et al., "CellFlux: Simulating Cellular Morphology Changes via Flow
+Matching," ICML 2025.
+
+Modifications in this repository implement Frequency-Residual Flow Learning,
+Multi-Timestep Representation Alignment, and Frequency-Aware Sampling
+Guidance. Upstream license and copyright notices are retained in LICENSE and
+source-file headers.

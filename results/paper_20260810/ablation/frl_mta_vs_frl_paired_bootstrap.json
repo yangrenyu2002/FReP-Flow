@@ -1,0 +1,72 @@
+{
+  "dataset": "bbbc021",
+  "protocol": "fixed matched classes; paired class-level bootstrap; lower is better",
+  "note": "bootstrap_support_improvement is the fraction of bootstrap resamples with baseline minus ours greater than zero; it is not a formal p-value",
+  "num_classes": 17,
+  "seed": 0,
+  "num_bootstrap": 10000,
+  "classes": [
+    "AZ138",
+    "AZ258",
+    "PD-169316",
+    "PP-2",
+    "alsterpaullone",
+    "bryostatin",
+    "camptothecin",
+    "chlorambucil",
+    "cisplatin",
+    "colchicine",
+    "cytochalasin B",
+    "etoposide",
+    "floxuridine",
+    "methotrexate",
+    "mevinolin/lovastatin",
+    "mitomycin C",
+    "mitoxantrone"
+  ],
+  "FIDc": {
+    "baseline_mean": 91.4443691478056,
+    "ours_mean": 92.18319657269646,
+    "delta_mean": -0.7388274248908573,
+    "bootstrap_delta_ci95": [
+      -3.9902095570283853,
+      2.6575512493357962
+    ],
+    "relative_improvement_percent": -0.8079528917703589,
+    "bootstrap_relative_improvement_ci95": [
+      -4.562909916798921,
+      2.797923490632816
+    ],
+    "bootstrap_support_improvement": 0.3307,
+    "classes_improved": 6,
+    "classes_tied": 0,
+    "classes_worse": 11
+  },
+  "KIDc": {
+    "baseline_mean": 0.06542425953290042,
+    "ours_mean": 0.06690174932865535,
+    "delta_mean": -0.0014774897957549327,
+    "bootstrap_delta_ci95": [
+      -0.007024927218170732,
+      0.004439169343780059
+    ],
+    "relative_improvement_percent": -2.2583210055467813,
+    "bootstrap_relative_improvement_ci95": [
+      -11.519717232612715,
+      6.270325230237518
+    ],
+    "bootstrap_support_improvement": 0.3024,
+    "classes_improved": 6,
+    "classes_tied": 0,
+    "classes_worse": 11
+  },
+  "provenance": {
+    "baseline_path": "results/paper_20260810/ablation/bbbc021_ablation_frl_epoch4_fid5120_detail.json",
+    "baseline_sha256": "7dae8a659af54bb7a9df6db5706bf873400819a08cf869d7c7796467123fe3d4",
+    "ours_path": "results/paper_20260810/ablation/bbbc021_ablation_frl_mta_epoch4_fid5120_detail.json",
+    "ours_sha256": "d012e5cccc9f93e77f38e1bfe351a5fa6b4de2c11aaba79ad48b9afa8101075d",
+    "class_list_path": null,
+    "class_list_sha256": null,
+    "numpy_version": "1.26.4"
+  }
+}

@@ -1,0 +1,19 @@
+# Data and checkpoints are supplied separately.
+local_data/
+data/
+outputs/
+output_dir/
+checkpoints/*.pth
+checkpoints/*.pt
+checkpoints/*.ckpt
+
+# Python and notebook artifacts.
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# System and editor files.
+.DS_Store
+.idea/
+.vscode/

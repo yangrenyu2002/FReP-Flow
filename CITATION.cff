@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use FReP-Flow, please cite this software."
+title: "FReP-Flow: Frequency-Residual Phenotype Flow"
+type: software
+authors:
+  - family-names: Lv
+    given-names: Zongnan
+  - family-names: Yang
+    given-names: Renyu
+  - family-names: Shao
+    given-names: Chunxue
+  - family-names: Yu
+    given-names: Qi
+  - family-names: Wei
+    given-names: Meiqi
+  - family-names: Yang
+    given-names: Guang
+  - family-names: Wang
+    given-names: Ziheng
+preferred-citation:
+  type: article
+  title: "FReP-Flow: Frequency-Residual Phenotype Flow for Perturbation Image Generation"
+  authors:
+    - family-names: Lv
+      given-names: Zongnan
+    - family-names: Yang
+      given-names: Renyu
+    - family-names: Shao
+      given-names: Chunxue
+    - family-names: Yu
+      given-names: Qi
+    - family-names: Wei
+      given-names: Meiqi
+    - family-names: Yang
+      given-names: Guang
+    - family-names: Wang
+      given-names: Ziheng
+  year: 2026
